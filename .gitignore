@@ -1,0 +1,8 @@
+.env
+.env.*
+*.backup.json
+backup-*.json
+*backup*.json
+node_modules/
+Thumbs.db
+.DS_Store
